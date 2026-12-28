@@ -1,6 +1,6 @@
 cask "phi-phi-island" do
-  version "0.1.0"
-  sha256 "6dcf1b7a390c0fa398cd34b8cf4e2221554bc44e231309868f7b8f4e2ae4aa52"
+  version "0.1.2"
+  sha256 "5426b6d0ccf5b51062eab4886388841e12378b43bde9702eba0fba5aa2fcaa94"
 
   url "https://github.com/zestzero/phi-phi-island/releases/download/v#{version}/Phi-Phi-Island-#{version}-macos-arm64.zip"
   name "Phi Phi Island"
